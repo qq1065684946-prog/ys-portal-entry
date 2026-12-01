@@ -1,0 +1,8 @@
+{
+  "v": 1,
+  "alg": "PBKDF2-SHA256-100000/AES-256-GCM",
+  "salt": "PnFipiuvU14uuLoCMd9WHg==",
+  "iv": "sg5X2cim8xjIk4uf",
+  "ct": "8g2HnwBYRSx9viENldIj61pgSzeuT3EimLVczHavn/cFi7yOMaAo00nqruFNQADo7DCyroGe1PM=",
+  "updatedAt": 1796166343163
+}
